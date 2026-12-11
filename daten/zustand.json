@@ -1,6 +1,8 @@
 {
  "crafts": {
   "gandalf opens|M": {
+   "gecraftetStand": 1796741051,
+   "gecraftetVon": "Olaf",
    "gemeldet": 1797016663,
    "gemeldetFuer": 1796943428
   }
@@ -51,5 +53,5 @@
   }
  },
  "sammelTag": "2026-12-11",
- "telegramOffset": 0
+ "telegramOffset": 469832794
 }
