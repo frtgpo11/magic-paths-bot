@@ -21,6 +21,13 @@ Add-on **Magic Paths** bereit ist (Feature PROJ-19). Läuft kostenlos auf GitHub
    Permissions: **Contents: Read and write**. Ablaufdatum nach Wunsch (danach neu einrichten).
    Sperren: denselben Schlüssel dort löschen.
 
+## Zeitgeber (alle 15 Minuten)
+GitHub startet geplante Läufe nur etwa alle 80–90 Minuten. Deshalb stößt **cron-job.org** (Konto von Olaf,
+Job „Magic Paths Prüflauf“) den Lauf alle 15 Minuten an: `POST https://api.github.com/repos/frtgpo11/magic-paths-bot/actions/workflows/pruefen.yml/dispatches`,
+Kopfzeilen `Authorization: Bearer <Schlüssel>`, `Accept: application/vnd.github+json`, `User-Agent: magic-paths-zeitgeber`,
+Inhalt `{"ref":"main"}`, Antwort 204. Schlüssel „Magic Paths Zeitgeber“: nur dieses Repo, Recht **Actions: Read and write**,
+läuft am 10.12.2027 ab (dann neu erzeugen und bei cron-job.org eintragen). Der GitHub-Zeitplan bleibt als Notlösung.
+
 ## Auf einem PC mitmachen
 ZIP mit dem Ordner `hochladen` entpacken (an einen festen Ort, z. B. `Dokumente\MagicPaths-Hochladen`),
 `Einrichten.cmd` doppelklicken, Spielordner bestätigen, Schlüssel einfügen. Fertig.
