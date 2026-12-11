@@ -1,12 +1,26 @@
 {
  "crafts": {
   "gandalf opens|M": {
-   "gemeldet": 1797006457,
+   "gemeldet": 1797016663,
    "gemeldetFuer": 1796943428
   }
  },
  "gewarntFuer": 0,
  "nachrichten": {
+  "12": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1796943428,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1796741051,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797016663
+  },
   "6": {
    "art": "meldung",
    "eintraege": [
