@@ -8,7 +8,7 @@ on:
       testnachricht:
         description: "Testnachricht in die Gruppe senden"
         type: boolean
-        default: true
+        default: false
 permissions:
   contents: write
 concurrency:
