@@ -1,7 +1,7 @@
 {
  "crafts": {
   "gandalf opens|M": {
-   "gemeldet": 1796997751,
+   "gemeldet": 1797006457,
    "gemeldetFuer": 1796943428
   }
  },
@@ -20,6 +20,20 @@
     }
    ],
    "zeit": 1796997751
+  },
+  "9": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1796943428,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1796741051,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797006457
   }
  },
  "sammelTag": "2026-12-11",
