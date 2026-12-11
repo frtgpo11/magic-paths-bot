@@ -1,0 +1,70 @@
+{
+    "pc":  "ORNN",
+    "hochgeladen":  1796997585,
+    "staende":  [
+                    {
+                        "name":  "Babajaga Opens",
+                        "craft":  "T",
+                        "bereitAb":  1797160288,
+                        "stand":  1796991089,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    },
+                    {
+                        "name":  "Drstrange Opens",
+                        "craft":  "M",
+                        "bereitAb":  1797321980,
+                        "stand":  1796979982,
+                        "aus":  false,
+                        "zusatz":  ""
+                    },
+                    {
+                        "name":  "Drstrange Opens",
+                        "craft":  "T",
+                        "bereitAb":  1797094929,
+                        "stand":  1796925731,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    },
+                    {
+                        "name":  "Friendly Enemy",
+                        "craft":  "T",
+                        "bereitAb":  1797160241,
+                        "stand":  1796991042,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    },
+                    {
+                        "name":  "Galadriel Opens",
+                        "craft":  "M",
+                        "bereitAb":  1797104552,
+                        "stand":  1796762553,
+                        "aus":  false,
+                        "zusatz":  ""
+                    },
+                    {
+                        "name":  "Galadriel Opens",
+                        "craft":  "T",
+                        "bereitAb":  1797161021,
+                        "stand":  1796991822,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    },
+                    {
+                        "name":  "Gandalf Opens",
+                        "craft":  "M",
+                        "bereitAb":  1796943428,
+                        "stand":  1796741051,
+                        "aus":  false,
+                        "zusatz":  ""
+                    },
+                    {
+                        "name":  "Gandalf Opens",
+                        "craft":  "T",
+                        "bereitAb":  1797091696,
+                        "stand":  1796922497,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    }
+                ]
+}
