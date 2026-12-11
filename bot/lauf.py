@@ -52,6 +52,7 @@ def zustand_schreiben(zustand):
 
 
 def klicks_verarbeiten(tg, zustand):
+    tg.diagnose()
     try:
         klicks, offset = tg.klicks(int(zustand.get("telegramOffset") or 0))
     except TelegramFehler as fehler:
