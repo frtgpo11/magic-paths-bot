@@ -105,7 +105,7 @@ function Merge-Staende($dateien) {
 }
 
 function Get-Token {
-    $sicher = Get-Content $Schluessel -Raw | ConvertTo-SecureString
+    $sicher = (Get-Content $Schluessel -Raw).Trim() | ConvertTo-SecureString
     $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sicher)
     try { return [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr) }
     finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr) }
