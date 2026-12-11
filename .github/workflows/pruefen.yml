@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      testnachricht:
+        description: "Testnachricht in die Gruppe senden"
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -19,6 +24,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          TESTNACHRICHT: ${{ inputs.testnachricht }}
         run: python3 bot/lauf.py
       - name: Zustand speichern
         run: |

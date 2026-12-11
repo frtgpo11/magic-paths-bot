@@ -86,6 +86,13 @@ def main():
             print("TELEGRAM_TOKEN oder TELEGRAM_CHAT fehlt (GitHub Secrets). Noch nicht eingerichtet, nichts zu tun.")
             return 0
         tg = Telegram(token, chat)
+        if os.environ.get("TESTNACHRICHT") == "true":
+            try:
+                tg.senden("Magic Paths: Bot ist verbunden. ✔", [])
+                print("Testnachricht gesendet.")
+            except TelegramFehler as fehler:
+                print(f"Testnachricht NICHT gesendet: {fehler}")
+                return 1
         klicks_verarbeiten(tg, zustand)
 
     eingaenge = eingaenge_lesen()
