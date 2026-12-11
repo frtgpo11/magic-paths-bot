@@ -1,0 +1,13 @@
+Magic Paths – Hochlade-Programm für die Telegram-Meldungen
+
+1. Diesen Ordner an einen festen Ort legen (z. B. Dokumente\MagicPaths-Hochladen).
+   Nicht später verschieben, sonst noch einmal einrichten.
+2. Einrichten.cmd doppelklicken.
+3. Spielordner bestätigen (der Ordner _forever_, in dem WTF liegt).
+4. Den Zugangsschlüssel von Olaf einfügen (Rechtsklick), Enter.
+
+Danach lädt der PC nach jedem Ausloggen oder Neu laden selbst hoch. Der Schlüssel wird
+verschlüsselt gespeichert; nur dein Windows-Konto kann ihn lesen.
+
+Herausnehmen: Entfernen.cmd doppelklicken.
+Probleme: hochladen.log in diesem Ordner an Olaf schicken.

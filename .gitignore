@@ -1,0 +1,6 @@
+# Nur auf dem jeweiligen PC, nie ins Repo
+hochladen/schluessel.dat
+hochladen/einstellungen.json
+hochladen/letzter-stand.txt
+hochladen/hochladen.log*
+__pycache__/
