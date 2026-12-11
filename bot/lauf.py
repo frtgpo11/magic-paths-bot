@@ -83,8 +83,8 @@ def main():
     if not probe:
         token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT")
         if not token or not chat:
-            print("TELEGRAM_TOKEN oder TELEGRAM_CHAT fehlt (GitHub Secrets).")
-            return 1
+            print("TELEGRAM_TOKEN oder TELEGRAM_CHAT fehlt (GitHub Secrets). Noch nicht eingerichtet, nichts zu tun.")
+            return 0
         tg = Telegram(token, chat)
         klicks_verarbeiten(tg, zustand)
 
