@@ -1,7 +1,27 @@
 {
- "crafts": {},
+ "crafts": {
+  "gandalf opens|M": {
+   "gemeldet": 1796997751,
+   "gemeldetFuer": 1796943428
+  }
+ },
  "gewarntFuer": 0,
- "nachrichten": {},
+ "nachrichten": {
+  "6": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1796943428,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1796741051,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1796997751
+  }
+ },
  "sammelTag": "2026-12-11",
  "telegramOffset": 0
 }
