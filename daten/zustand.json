@@ -7,7 +7,7 @@
    "gemeldetFuer": 1797094929
   },
   "galadriel opens|M": {
-   "gemeldet": 1797104725,
+   "gemeldet": 1797111552,
    "gemeldetFuer": 1797104552
   },
   "gandalf opens|M": {
@@ -106,6 +106,20 @@
     }
    ],
    "zeit": 1797106524
+  },
+  "21": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797104552,
+     "craft": "M",
+     "k": "galadriel opens|M",
+     "name": "Galadriel Opens",
+     "stand": 1796762553,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797111552
   },
   "6": {
    "art": "meldung",
