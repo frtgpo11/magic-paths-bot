@@ -6,6 +6,10 @@
    "gemeldet": 1797095729,
    "gemeldetFuer": 1797094929
   },
+  "galadriel opens|M": {
+   "gemeldet": 1797104725,
+   "gemeldetFuer": 1797104552
+  },
   "gandalf opens|M": {
    "gecraftetStand": 1796741051,
    "gecraftetVon": "Olaf",
@@ -74,6 +78,20 @@
     }
    ],
    "zeit": 1797099325
+  },
+  "19": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797104552,
+     "craft": "M",
+     "k": "galadriel opens|M",
+     "name": "Galadriel Opens",
+     "stand": 1796762553,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797104725
   },
   "6": {
    "art": "meldung",
