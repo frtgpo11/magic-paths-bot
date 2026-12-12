@@ -1,6 +1,8 @@
 {
  "crafts": {
   "drstrange opens|T": {
+   "gecraftetStand": 1796925731,
+   "gecraftetVon": "Olaf",
    "gemeldet": 1797095729,
    "gemeldetFuer": 1797094929
   },
@@ -89,5 +91,5 @@
   }
  },
  "sammelTag": "2026-12-12",
- "telegramOffset": 469832794
+ "telegramOffset": 469832796
 }
