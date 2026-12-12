@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797001562,
+    "hochgeladen":  1797046533,
     "staende":  [
                     {
                         "name":  "Babajaga Opens",
@@ -53,8 +53,8 @@
                     {
                         "name":  "Gandalf Opens",
                         "craft":  "M",
-                        "bereitAb":  1796943428,
-                        "stand":  1796741051,
+                        "bereitAb":  1797285512,
+                        "stand":  1796943513,
                         "aus":  false,
                         "zusatz":  ""
                     },
