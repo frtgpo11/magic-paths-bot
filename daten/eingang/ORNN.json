@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797094024,
+    "hochgeladen":  1797096481,
     "staende":  [
                     {
                         "name":  "Babajaga Opens",
@@ -21,8 +21,8 @@
                     {
                         "name":  "Drstrange Opens",
                         "craft":  "T",
-                        "bereitAb":  1797094929,
-                        "stand":  1796925731,
+                        "bereitAb":  1797265651,
+                        "stand":  1797096452,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
