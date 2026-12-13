@@ -1,12 +1,12 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797163585,
+    "hochgeladen":  1797174662,
     "staende":  [
                     {
                         "name":  "Babajaga Opens",
                         "craft":  "T",
-                        "bereitAb":  1797160288,
-                        "stand":  1796991089,
+                        "bereitAb":  1797329520,
+                        "stand":  1797160321,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
@@ -45,8 +45,8 @@
                     {
                         "name":  "Galadriel Opens",
                         "craft":  "T",
-                        "bereitAb":  1797161021,
-                        "stand":  1796991822,
+                        "bereitAb":  1797332850,
+                        "stand":  1797163651,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
