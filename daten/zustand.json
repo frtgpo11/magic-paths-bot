@@ -1,10 +1,18 @@
 {
  "crafts": {
+  "babajaga opens|T": {
+   "gemeldet": 1797160526,
+   "gemeldetFuer": 1797160288
+  },
   "drstrange opens|T": {
    "gecraftetStand": 1796925731,
    "gecraftetVon": "Olaf",
    "gemeldet": 1797095729,
    "gemeldetFuer": 1797094929
+  },
+  "friendly enemy|T": {
+   "gemeldet": 1797160526,
+   "gemeldetFuer": 1797160241
   },
   "galadriel opens|M": {
    "gemeldet": 1797118236,
@@ -162,6 +170,34 @@
     }
    ],
    "zeit": 1797120931
+  },
+  "25": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797160241,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1796991042,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797160526
+  },
+  "26": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797160288,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1796991089,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797160526
   },
   "6": {
    "art": "meldung",
