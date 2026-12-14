@@ -1,7 +1,23 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797174662,
+    "hochgeladen":  1797260762,
     "staende":  [
+                    {
+                        "name":  "Alatar Opens",
+                        "craft":  "M",
+                        "bereitAb":  1797551328,
+                        "stand":  1797209329,
+                        "aus":  false,
+                        "zusatz":  ""
+                    },
+                    {
+                        "name":  "Alatar Opens",
+                        "craft":  "T",
+                        "bereitAb":  1797381622,
+                        "stand":  1797212423,
+                        "aus":  false,
+                        "zusatz":  "Arkanit"
+                    },
                     {
                         "name":  "Babajaga Opens",
                         "craft":  "T",
