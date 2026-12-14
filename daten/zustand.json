@@ -7,8 +7,8 @@
   "drstrange opens|T": {
    "gecraftetStand": 1796925731,
    "gecraftetVon": "Olaf",
-   "gemeldet": 1797095729,
-   "gemeldetFuer": 1797094929
+   "gemeldet": 1797265841,
+   "gemeldetFuer": 1797265651
   },
   "friendly enemy|T": {
    "gemeldet": 1797260453,
@@ -399,19 +399,19 @@
    ],
    "zeit": 1797262049
   },
-  "9": {
-   "art": "erinnerung",
+  "41": {
+   "art": "meldung",
    "eintraege": [
     {
-     "bereitAb": 1796943428,
-     "craft": "M",
-     "k": "gandalf opens|M",
-     "name": "Gandalf Opens",
-     "stand": 1796741051,
-     "zusatz": ""
+     "bereitAb": 1797265651,
+     "craft": "T",
+     "k": "drstrange opens|T",
+     "name": "Drstrange Opens",
+     "stand": 1797096452,
+     "zusatz": "Arkanit"
     }
    ],
-   "zeit": 1797006457
+   "zeit": 1797265841
   }
  },
  "sammelTag": "2026-12-14",
