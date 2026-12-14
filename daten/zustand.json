@@ -11,7 +11,7 @@
    "gemeldetFuer": 1797265651
   },
   "friendly enemy|T": {
-   "gemeldet": 1797267655,
+   "gemeldet": 1797274849,
    "gemeldetFuer": 1797160241
   },
   "galadriel opens|M": {
@@ -440,6 +440,20 @@
     }
    ],
    "zeit": 1797269445
+  },
+  "46": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797160241,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1796991042,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797274849
   }
  },
  "sammelTag": "2026-12-14",
