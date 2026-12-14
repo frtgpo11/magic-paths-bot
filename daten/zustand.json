@@ -29,26 +29,12 @@
    "gemeldetFuer": 1796943428
   },
   "gandalf opens|T": {
-   "gemeldet": 1797269445,
+   "gemeldet": 1797276639,
    "gemeldetFuer": 1797261773
   }
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "12": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1796943428,
-     "craft": "M",
-     "k": "gandalf opens|M",
-     "name": "Gandalf Opens",
-     "stand": 1796741051,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797016663
-  },
   "13": {
    "art": "meldung",
    "eintraege": [
@@ -454,6 +440,20 @@
     }
    ],
    "zeit": 1797274849
+  },
+  "47": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797261773,
+     "craft": "T",
+     "k": "gandalf opens|T",
+     "name": "Gandalf Opens",
+     "stand": 1797092574,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797276639
   }
  },
  "sammelTag": "2026-12-14",
