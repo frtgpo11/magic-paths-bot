@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797260762,
+    "hochgeladen":  1797268022,
     "staende":  [
                     {
                         "name":  "Alatar Opens",
@@ -37,8 +37,8 @@
                     {
                         "name":  "Drstrange Opens",
                         "craft":  "T",
-                        "bereitAb":  1797265651,
-                        "stand":  1797096452,
+                        "bereitAb":  1797437155,
+                        "stand":  1797267956,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
