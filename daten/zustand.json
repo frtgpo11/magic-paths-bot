@@ -25,8 +25,8 @@
   "gandalf opens|M": {
    "gecraftetStand": 1796741051,
    "gecraftetVon": "Olaf",
-   "gemeldet": 1797016663,
-   "gemeldetFuer": 1796943428
+   "gemeldet": 1797285649,
+   "gemeldetFuer": 1797285512
   },
   "gandalf opens|T": {
    "gemeldet": 1797283842,
@@ -482,6 +482,20 @@
     }
    ],
    "zeit": 1797283842
+  },
+  "50": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797285512,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1796943513,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797285649
   }
  },
  "sammelTag": "2026-12-14",
