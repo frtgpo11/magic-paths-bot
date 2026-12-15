@@ -5,7 +5,7 @@
    "gemeldetFuer": 1797329520
   },
   "drstrange opens|M": {
-   "gemeldet": 1797325246,
+   "gemeldet": 1797332455,
    "gemeldetFuer": 1797321980
   },
   "drstrange opens|T": {
@@ -15,7 +15,7 @@
    "gemeldetFuer": 1797265651
   },
   "friendly enemy|T": {
-   "gemeldet": 1797325246,
+   "gemeldet": 1797332455,
    "gemeldetFuer": 1797160241
   },
   "galadriel opens|M": {
@@ -578,6 +578,34 @@
     }
    ],
    "zeit": 1797329728
+  },
+  "56": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797160241,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1796991042,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797332455
+  },
+  "57": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797321980,
+     "craft": "M",
+     "k": "drstrange opens|M",
+     "name": "Drstrange Opens",
+     "stand": 1796979982,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797332455
   }
  },
  "sammelTag": "2026-12-15",
