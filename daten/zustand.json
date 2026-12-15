@@ -39,20 +39,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "16": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797094929,
-     "craft": "T",
-     "k": "drstrange opens|T",
-     "name": "Drstrange Opens",
-     "stand": 1796925731,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797095729
-  },
   "17": {
    "art": "erinnerung",
    "eintraege": [
