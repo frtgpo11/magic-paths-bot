@@ -1,7 +1,7 @@
 {
  "crafts": {
   "babajaga opens|T": {
-   "gemeldet": 1797351327,
+   "gemeldet": 1797358528,
    "gemeldetFuer": 1797329520
   },
   "drstrange opens|M": {
@@ -39,20 +39,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "17": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797091696,
-     "craft": "T",
-     "k": "gandalf opens|T",
-     "name": "Gandalf Opens",
-     "stand": 1796922497,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797099325
-  },
   "19": {
    "art": "meldung",
    "eintraege": [
@@ -718,6 +704,20 @@
     }
    ],
    "zeit": 1797354926
+  },
+  "68": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797329520,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797160321,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797358528
   }
  },
  "sammelTag": "2026-12-15",
