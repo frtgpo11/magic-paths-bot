@@ -39,20 +39,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "20": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797091696,
-     "craft": "T",
-     "k": "gandalf opens|T",
-     "name": "Gandalf Opens",
-     "stand": 1796922497,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797106524
-  },
   "21": {
    "art": "erinnerung",
    "eintraege": [
