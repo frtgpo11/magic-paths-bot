@@ -1,7 +1,7 @@
 {
  "crafts": {
   "babajaga opens|T": {
-   "gemeldet": 1797336926,
+   "gemeldet": 1797344127,
    "gemeldetFuer": 1797329520
   },
   "drstrange opens|M": {
@@ -662,6 +662,20 @@
     }
    ],
    "zeit": 1797340532
+  },
+  "62": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797329520,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797160321,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797344127
   }
  },
  "sammelTag": "2026-12-15",
