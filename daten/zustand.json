@@ -39,20 +39,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "21": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797104552,
-     "craft": "M",
-     "k": "galadriel opens|M",
-     "name": "Galadriel Opens",
-     "stand": 1796762553,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797111552
-  },
   "22": {
    "art": "erinnerung",
    "eintraege": [
