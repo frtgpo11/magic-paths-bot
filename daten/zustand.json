@@ -4,6 +4,10 @@
    "gemeldet": 1797167725,
    "gemeldetFuer": 1797160288
   },
+  "drstrange opens|M": {
+   "gemeldet": 1797325246,
+   "gemeldetFuer": 1797321980
+  },
   "drstrange opens|T": {
    "gecraftetStand": 1796925731,
    "gecraftetVon": "Olaf",
@@ -11,7 +15,7 @@
    "gemeldetFuer": 1797265651
   },
   "friendly enemy|T": {
-   "gemeldet": 1797289247,
+   "gemeldet": 1797325246,
    "gemeldetFuer": 1797160241
   },
   "galadriel opens|M": {
@@ -538,8 +542,30 @@
     }
    ],
    "zeit": 1797292848
+  },
+  "54": {
+   "art": "sammel",
+   "eintraege": [
+    {
+     "bereitAb": 1797160241,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1796991042,
+     "zusatz": "Arkanit"
+    },
+    {
+     "bereitAb": 1797321980,
+     "craft": "M",
+     "k": "drstrange opens|M",
+     "name": "Drstrange Opens",
+     "stand": 1796979982,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797325246
   }
  },
- "sammelTag": "2026-12-14",
+ "sammelTag": "2026-12-15",
  "telegramOffset": 469832796
 }
