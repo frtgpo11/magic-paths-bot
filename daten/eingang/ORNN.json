@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797437881,
+    "hochgeladen":  1797455281,
     "staende":  [
                     {
                         "name":  "Alatar Opens",
@@ -13,18 +13,18 @@
                     {
                         "name":  "Alatar Opens",
                         "craft":  "T",
-                        "bereitAb":  1797381622,
-                        "stand":  1797212423,
+                        "bereitAb":  1797554644,
+                        "stand":  1797385445,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
                     {
                         "name":  "Babajaga Opens",
                         "craft":  "T",
-                        "bereitAb":  1797501193,
-                        "stand":  1797331994,
+                        "bereitAb":  1797501195,
+                        "stand":  1797384659,
                         "aus":  false,
-                        "zusatz":  "Arkanit"
+                        "zusatz":  ""
                     },
                     {
                         "name":  "Drstrange Opens",
@@ -77,8 +77,8 @@
                     {
                         "name":  "Gandalf Opens",
                         "craft":  "T",
-                        "bereitAb":  1797432134,
-                        "stand":  1797292016,
+                        "bereitAb":  1797624024,
+                        "stand":  1797454825,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     }
