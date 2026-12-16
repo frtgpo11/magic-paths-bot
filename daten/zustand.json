@@ -43,48 +43,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "25": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160241,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1796991042,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797160526
-  },
-  "26": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160288,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1796991089,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797160526
-  },
-  "27": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797161021,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1796991822,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797161435
-  },
   "28": {
    "art": "erinnerung",
    "eintraege": [
