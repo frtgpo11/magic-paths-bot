@@ -43,34 +43,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "28": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160241,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1796991042,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797167725
-  },
-  "29": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160288,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1796991089,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797167725
-  },
   "30": {
    "art": "erinnerung",
    "eintraege": [
