@@ -23,7 +23,7 @@
    "gemeldetFuer": 1797160241
   },
   "galadriel opens|M": {
-   "gemeldet": 1797450331,
+   "gemeldet": 1797457558,
    "gemeldetFuer": 1797450115
   },
   "galadriel opens|T": {
@@ -750,6 +750,20 @@
     }
    ],
    "zeit": 1797454846
+  },
+  "88": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797450115,
+     "craft": "M",
+     "k": "galadriel opens|M",
+     "name": "Galadriel Opens",
+     "stand": 1797108116,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797457558
   }
  },
  "sammelTag": "2026-12-16",
