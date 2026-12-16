@@ -43,20 +43,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "30": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797161021,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1796991822,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797168636
-  },
   "31": {
    "art": "erinnerung",
    "eintraege": [
