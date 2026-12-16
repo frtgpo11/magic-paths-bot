@@ -1,5 +1,9 @@
 {
  "crafts": {
+  "alatar opens|T": {
+   "gemeldet": 1797381929,
+   "gemeldetFuer": 1797381622
+  },
   "babajaga opens|T": {
    "gemeldet": 1797358528,
    "gemeldetFuer": 1797329520
@@ -690,6 +694,20 @@
     }
    ],
    "zeit": 1797375649
+  },
+  "73": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797381622,
+     "craft": "T",
+     "k": "alatar opens|T",
+     "name": "Alatar Opens",
+     "stand": 1797212423,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797381929
   }
  },
  "sammelTag": "2026-12-15",
