@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797365162,
+    "hochgeladen":  1797381362,
     "staende":  [
                     {
                         "name":  "Alatar Opens",
@@ -45,8 +45,8 @@
                     {
                         "name":  "Friendly Enemy",
                         "craft":  "T",
-                        "bereitAb":  1797160241,
-                        "stand":  1796991042,
+                        "bereitAb":  1797540761,
+                        "stand":  1797375603,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
