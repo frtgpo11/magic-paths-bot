@@ -43,20 +43,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "38": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160241,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1796991042,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797253253
-  },
   "39": {
    "art": "erinnerung",
    "eintraege": [
