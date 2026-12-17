@@ -85,20 +85,6 @@
    ],
    "zeit": 1797544844
   },
-  "50": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797285512,
-     "craft": "M",
-     "k": "gandalf opens|M",
-     "name": "Gandalf Opens",
-     "stand": 1796943513,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797285649
-  },
   "51": {
    "art": "erinnerung",
    "eintraege": [
