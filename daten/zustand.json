@@ -43,20 +43,6 @@
  },
  "gewarntFuer": 0,
  "nachrichten": {
-  "36": {
-   "art": "sammel",
-   "eintraege": [
-    {
-     "bereitAb": 1797160241,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1796991042,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797238846
-  },
   "37": {
    "art": "erinnerung",
    "eintraege": [
@@ -752,6 +738,6 @@
    "zeit": 1797457558
   }
  },
- "sammelTag": "2026-12-16",
+ "sammelTag": "2026-12-17",
  "telegramOffset": 469832796
 }
