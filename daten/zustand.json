@@ -5,7 +5,7 @@
    "gemeldetFuer": 1797381622
   },
   "babajaga opens|T": {
-   "gemeldet": 1797501644,
+   "gemeldet": 1797508846,
    "gemeldetFuer": 1797501195
   },
   "drstrange opens|M": {
@@ -750,6 +750,20 @@
     }
    ],
    "zeit": 1797505246
+  },
+  "91": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797501195,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797384659,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797508846
   }
  },
  "sammelTag": "2026-12-17",
