@@ -41,7 +41,7 @@
    "gemeldetFuer": 1797432134
   }
  },
- "gewarntFuer": 0,
+ "gewarntFuer": 1797463441,
  "nachrichten": {
   "100": {
    "art": "erinnerung",
@@ -112,20 +112,6 @@
     }
    ],
    "zeit": 1797548210
-  },
-  "52": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797261773,
-     "craft": "T",
-     "k": "gandalf opens|T",
-     "name": "Gandalf Opens",
-     "stand": 1797092574,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797291038
   },
   "53": {
    "art": "erinnerung",
