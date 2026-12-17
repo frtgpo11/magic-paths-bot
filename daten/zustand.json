@@ -19,7 +19,7 @@
    "gemeldetFuer": 1797437155
   },
   "friendly enemy|T": {
-   "gemeldet": 1797541243,
+   "gemeldet": 1797548210,
    "gemeldetFuer": 1797540761
   },
   "galadriel opens|M": {
@@ -27,7 +27,7 @@
    "gemeldetFuer": 1797450115
   },
   "galadriel opens|T": {
-   "gemeldet": 1797541243,
+   "gemeldet": 1797548210,
    "gemeldetFuer": 1797504616
   },
   "gandalf opens|M": {
@@ -84,6 +84,34 @@
     }
    ],
    "zeit": 1797544844
+  },
+  "103": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797504616,
+     "craft": "T",
+     "k": "galadriel opens|T",
+     "name": "Galadriel Opens",
+     "stand": 1797335417,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797548210
+  },
+  "104": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797540761,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1797375603,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797548210
   },
   "51": {
    "art": "erinnerung",
