@@ -37,8 +37,8 @@
   "gandalf opens|M": {
    "gecraftetStand": 1796741051,
    "gecraftetVon": "Olaf",
-   "gemeldet": 1797292848,
-   "gemeldetFuer": 1797285512
+   "gemeldet": 1797634682,
+   "gemeldetFuer": 1797634092
   },
   "gandalf opens|T": {
    "gemeldet": 1797631247,
@@ -708,6 +708,20 @@
     }
    ],
    "zeit": 1797631247
+  },
+  "146": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797634092,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1797292093,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797634682
   },
   "72": {
    "art": "erinnerung",
