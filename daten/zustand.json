@@ -415,34 +415,6 @@
    ],
    "zeit": 1797606049
   },
-  "63": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797160241,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1796991042,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797346850
-  },
-  "64": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797332850,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1797163651,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797347727
-  },
   "65": {
    "art": "erinnerung",
    "eintraege": [
