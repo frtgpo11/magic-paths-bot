@@ -41,8 +41,8 @@
    "gemeldetFuer": 1797285512
   },
   "gandalf opens|T": {
-   "gemeldet": 1797454846,
-   "gemeldetFuer": 1797432134
+   "gemeldet": 1797624047,
+   "gemeldetFuer": 1797624024
   }
  },
  "gewarntFuer": 1797463441,
@@ -596,6 +596,20 @@
     }
    ],
    "zeit": 1797622239
+  },
+  "138": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797624024,
+     "craft": "T",
+     "k": "gandalf opens|T",
+     "name": "Gandalf Opens",
+     "stand": 1797454825,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797624047
   },
   "71": {
    "art": "erinnerung",
