@@ -23,7 +23,7 @@
    "gemeldetFuer": 1797606974
   },
   "friendly enemy|T": {
-   "gemeldet": 1797716730,
+   "gemeldet": 1797723773,
    "gemeldetFuer": 1797715970
   },
   "galadriel opens|M": {
@@ -1212,6 +1212,20 @@
     }
    ],
    "zeit": 1797720328
+  },
+  "178": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797715970,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1797546771,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797723773
   },
   "89": {
    "art": "meldung",
