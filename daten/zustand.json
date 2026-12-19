@@ -31,7 +31,7 @@
    "gemeldetFuer": 1797450115
   },
   "galadriel opens|T": {
-   "gemeldet": 1797713137,
+   "gemeldet": 1797720328,
    "gemeldetFuer": 1797704633
   },
   "gandalf opens|M": {
@@ -1198,6 +1198,20 @@
     }
    ],
    "zeit": 1797716730
+  },
+  "177": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797704633,
+     "craft": "T",
+     "k": "galadriel opens|T",
+     "name": "Galadriel Opens",
+     "stand": 1797535434,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797720328
   },
   "89": {
    "art": "meldung",
