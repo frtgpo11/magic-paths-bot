@@ -13,7 +13,7 @@
    "gemeldetFuer": 1797501195
   },
   "drstrange opens|M": {
-   "gemeldet": 1797683439,
+   "gemeldet": 1797690652,
    "gemeldetFuer": 1797675928
   },
   "drstrange opens|T": {
@@ -1142,6 +1142,20 @@
     }
    ],
    "zeit": 1797685247
+  },
+  "173": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797675928,
+     "craft": "M",
+     "k": "drstrange opens|M",
+     "name": "Drstrange Opens",
+     "stand": 1797333929,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797690652
   },
   "77": {
    "art": "erinnerung",
