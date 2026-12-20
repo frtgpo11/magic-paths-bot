@@ -5,8 +5,8 @@
    "gemeldetFuer": 1797551328
   },
   "alatar opens|T": {
-   "gemeldet": 1797685247,
-   "gemeldetFuer": 1797554644
+   "gemeldet": 1797724849,
+   "gemeldetFuer": 1797724069
   },
   "babajaga opens|T": {
    "gemeldet": 1797685247,
@@ -1226,6 +1226,20 @@
     }
    ],
    "zeit": 1797723773
+  },
+  "179": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797724069,
+     "craft": "T",
+     "k": "alatar opens|T",
+     "name": "Alatar Opens",
+     "stand": 1797554870,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797724849
   },
   "89": {
    "art": "meldung",
