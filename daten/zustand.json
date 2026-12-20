@@ -47,20 +47,6 @@
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "102": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797501195,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1797384659,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797544844
-  },
   "103": {
    "art": "erinnerung",
    "eintraege": [
