@@ -27,8 +27,8 @@
    "gemeldetFuer": 1797715970
   },
   "galadriel opens|M": {
-   "gemeldet": 1797457558,
-   "gemeldetFuer": 1797450115
+   "gemeldet": 1797800446,
+   "gemeldetFuer": 1797800337
   },
   "galadriel opens|T": {
    "gemeldet": 1797727545,
@@ -41,40 +41,12 @@
    "gemeldetFuer": 1797634092
   },
   "gandalf opens|T": {
-   "gemeldet": 1797685247,
-   "gemeldetFuer": 1797624024
+   "gemeldet": 1797800446,
+   "gemeldetFuer": 1797800049
   }
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "100": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797504616,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1797335417,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797541243
-  },
-  "101": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797540761,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1797375603,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797541243
-  },
   "102": {
    "art": "erinnerung",
    "eintraege": [
@@ -1268,6 +1240,34 @@
     }
    ],
    "zeit": 1797783331
+  },
+  "182": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797800049,
+     "craft": "T",
+     "k": "gandalf opens|T",
+     "name": "Gandalf Opens",
+     "stand": 1797631005,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797800446
+  },
+  "183": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797800337,
+     "craft": "M",
+     "k": "galadriel opens|M",
+     "name": "Galadriel Opens",
+     "stand": 1797458338,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797800446
   }
  },
  "sammelTag": "2026-12-20",
