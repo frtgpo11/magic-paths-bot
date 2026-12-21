@@ -47,34 +47,6 @@
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "106": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797501195,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1797384659,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797552045
-  },
-  "107": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797551328,
-     "craft": "M",
-     "k": "alatar opens|M",
-     "name": "Alatar Opens",
-     "stand": 1797209329,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797552045
-  },
   "108": {
    "art": "meldung",
    "eintraege": [
