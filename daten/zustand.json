@@ -47,20 +47,6 @@
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "108": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797554644,
-     "craft": "T",
-     "k": "alatar opens|T",
-     "name": "Alatar Opens",
-     "stand": 1797385445,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797554730
-  },
   "109": {
    "art": "sammel",
    "eintraege": [
