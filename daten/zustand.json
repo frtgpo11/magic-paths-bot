@@ -9,7 +9,7 @@
    "gemeldetFuer": 1797724069
   },
   "babajaga opens|T": {
-   "gemeldet": 1797858052,
+   "gemeldet": 1797865256,
    "gemeldetFuer": 1797857161
   },
   "drstrange opens|M": {
@@ -51,76 +51,6 @@
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "120": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797501195,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1797384659,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797606049
-  },
-  "121": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797504616,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1797335417,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797606049
-  },
-  "122": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797540761,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1797375603,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797606049
-  },
-  "123": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797551328,
-     "craft": "M",
-     "k": "alatar opens|M",
-     "name": "Alatar Opens",
-     "stand": 1797209329,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797606049
-  },
-  "124": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797554644,
-     "craft": "T",
-     "k": "alatar opens|T",
-     "name": "Alatar Opens",
-     "stand": 1797385445,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797606049
-  },
   "125": {
    "art": "meldung",
    "eintraege": [
@@ -1058,6 +988,20 @@
     }
    ],
    "zeit": 1797862533
+  },
+  "188": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797857161,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797687962,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797865256
   }
  },
  "sammelTag": "2026-12-21",
