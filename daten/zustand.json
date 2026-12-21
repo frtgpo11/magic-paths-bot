@@ -9,7 +9,7 @@
    "gemeldetFuer": 1797724069
   },
   "babajaga opens|T": {
-   "gemeldet": 1797886852,
+   "gemeldet": 1797894051,
    "gemeldetFuer": 1797857161
   },
   "drstrange opens|M": {
@@ -51,20 +51,6 @@
  },
  "gewarntFuer": 1797463441,
  "nachrichten": {
-  "146": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797634092,
-     "craft": "M",
-     "k": "gandalf opens|M",
-     "name": "Gandalf Opens",
-     "stand": 1797292093,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797634682
-  },
   "147": {
    "art": "erinnerung",
    "eintraege": [
@@ -848,6 +834,20 @@
     }
    ],
    "zeit": 1797893128
+  },
+  "199": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797857161,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797687962,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797894051
   }
  },
  "sammelTag": "2026-12-21",
