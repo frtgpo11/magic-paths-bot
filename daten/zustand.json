@@ -45,7 +45,7 @@
    "gemeldetFuer": 1797800049
   },
   "merlin opens|T": {
-   "gemeldet": 1797869729,
+   "gemeldet": 1797876929,
    "gemeldetFuer": 1797862255
   }
  },
@@ -932,6 +932,20 @@
     }
    ],
    "zeit": 1797872451
+  },
+  "191": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797862255,
+     "craft": "T",
+     "k": "merlin opens|T",
+     "name": "Merlin Opens",
+     "stand": 1797693056,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797876929
   }
  },
  "sammelTag": "2026-12-21",
