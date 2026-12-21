@@ -1,6 +1,6 @@
 {
     "pc":  "ORNN",
-    "hochgeladen":  1797785942,
+    "hochgeladen":  1797811382,
     "staende":  [
                     {
                         "name":  "Alatar Opens",
@@ -53,8 +53,8 @@
                     {
                         "name":  "Galadriel Opens",
                         "craft":  "M",
-                        "bereitAb":  1797800337,
-                        "stand":  1797458338,
+                        "bereitAb":  1798152325,
+                        "stand":  1797810326,
                         "aus":  false,
                         "zusatz":  ""
                     },
@@ -77,8 +77,8 @@
                     {
                         "name":  "Gandalf Opens",
                         "craft":  "T",
-                        "bereitAb":  1797800049,
-                        "stand":  1797631005,
+                        "bereitAb":  1797969823,
+                        "stand":  1797800624,
                         "aus":  false,
                         "zusatz":  "Arkanit"
                     },
