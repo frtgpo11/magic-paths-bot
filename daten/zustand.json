@@ -43,6 +43,10 @@
   "gandalf opens|T": {
    "gemeldet": 1797807652,
    "gemeldetFuer": 1797800049
+  },
+  "merlin opens|T": {
+   "gemeldet": 1797862533,
+   "gemeldetFuer": 1797862255
   }
  },
  "gewarntFuer": 1797463441,
@@ -1040,6 +1044,20 @@
     }
    ],
    "zeit": 1797858052
+  },
+  "187": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797862255,
+     "craft": "T",
+     "k": "merlin opens|T",
+     "name": "Merlin Opens",
+     "stand": 1797693056,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797862533
   }
  },
  "sammelTag": "2026-12-21",
