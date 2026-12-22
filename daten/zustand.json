@@ -1,15 +1,15 @@
 {
  "crafts": {
   "alatar opens|M": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797894211
   },
   "alatar opens|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797897689
   },
   "babajaga opens|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797857161
   },
   "drstrange opens|M": {
@@ -23,7 +23,7 @@
    "gemeldetFuer": 1797782790
   },
   "friendly enemy|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797885818
   },
   "galadriel opens|M": {
@@ -31,7 +31,7 @@
    "gemeldetFuer": 1797800337
   },
   "galadriel opens|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797889470
   },
   "gandalf opens|M": {
@@ -45,132 +45,20 @@
    "gemeldetFuer": 1797800049
   },
   "hermine opens|M": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797903874
   },
   "hermine opens|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797899265
   },
   "merlin opens|T": {
-   "gemeldet": 1797937250,
+   "gemeldet": 1797944453,
    "gemeldetFuer": 1797862255
   }
  },
  "gewarntFuer": 1797819241,
  "nachrichten": {
-  "165": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797501195,
-     "craft": "T",
-     "k": "babajaga opens|T",
-     "name": "Babajaga Opens",
-     "stand": 1797384659,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "166": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797504616,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1797335417,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "167": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797540761,
-     "craft": "T",
-     "k": "friendly enemy|T",
-     "name": "Friendly Enemy",
-     "stand": 1797375603,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "168": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797551328,
-     "craft": "M",
-     "k": "alatar opens|M",
-     "name": "Alatar Opens",
-     "stand": 1797209329,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "169": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797554644,
-     "craft": "T",
-     "k": "alatar opens|T",
-     "name": "Alatar Opens",
-     "stand": 1797385445,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "170": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797606974,
-     "craft": "T",
-     "k": "drstrange opens|T",
-     "name": "Drstrange Opens",
-     "stand": 1797437775,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "171": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797624024,
-     "craft": "T",
-     "k": "gandalf opens|T",
-     "name": "Gandalf Opens",
-     "stand": 1797454825,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797685247
-  },
-  "172": {
-   "art": "erinnerung",
-   "eintraege": [
-    {
-     "bereitAb": 1797634092,
-     "craft": "M",
-     "k": "gandalf opens|M",
-     "name": "Gandalf Opens",
-     "stand": 1797292093,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797685247
-  },
   "173": {
    "art": "erinnerung",
    "eintraege": [
@@ -814,6 +702,118 @@
     }
    ],
    "zeit": 1797937250
+  },
+  "216": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797857161,
+     "craft": "T",
+     "k": "babajaga opens|T",
+     "name": "Babajaga Opens",
+     "stand": 1797687962,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "217": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797862255,
+     "craft": "T",
+     "k": "merlin opens|T",
+     "name": "Merlin Opens",
+     "stand": 1797693056,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "218": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797885818,
+     "craft": "T",
+     "k": "friendly enemy|T",
+     "name": "Friendly Enemy",
+     "stand": 1797716621,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "219": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797889470,
+     "craft": "T",
+     "k": "galadriel opens|T",
+     "name": "Galadriel Opens",
+     "stand": 1797720271,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "220": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797894211,
+     "craft": "M",
+     "k": "alatar opens|M",
+     "name": "Alatar Opens",
+     "stand": 1797552212,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "221": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797897689,
+     "craft": "T",
+     "k": "alatar opens|T",
+     "name": "Alatar Opens",
+     "stand": 1797728490,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "222": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797899265,
+     "craft": "T",
+     "k": "hermine opens|T",
+     "name": "Hermine Opens",
+     "stand": 1797730068,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797944453
+  },
+  "223": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797903874,
+     "craft": "M",
+     "k": "hermine opens|M",
+     "name": "Hermine Opens",
+     "stand": 1797561876,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797944453
   }
  },
  "sammelTag": "2026-12-22",
