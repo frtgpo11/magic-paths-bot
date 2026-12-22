@@ -41,7 +41,7 @@
    "gemeldetFuer": 1797634092
   },
   "gandalf opens|T": {
-   "gemeldet": 1797970530,
+   "gemeldet": 1797977732,
    "gemeldetFuer": 1797969823
   },
   "hermine opens|M": {
@@ -1276,6 +1276,20 @@
     }
    ],
    "zeit": 1797976847
+  },
+  "261": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797969823,
+     "craft": "T",
+     "k": "gandalf opens|T",
+     "name": "Gandalf Opens",
+     "stand": 1797800624,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797977732
   }
  },
  "sammelTag": "2026-12-22",
