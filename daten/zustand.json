@@ -59,20 +59,6 @@
  },
  "gewarntFuer": 1797819241,
  "nachrichten": {
-  "155": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797675928,
-     "craft": "M",
-     "k": "drstrange opens|M",
-     "name": "Drstrange Opens",
-     "stand": 1797333929,
-     "zusatz": ""
-    }
-   ],
-   "zeit": 1797676240
-  },
   "156": {
    "art": "erinnerung",
    "eintraege": [
