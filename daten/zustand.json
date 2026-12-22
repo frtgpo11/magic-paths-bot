@@ -59,20 +59,6 @@
  },
  "gewarntFuer": 1797819241,
  "nachrichten": {
-  "174": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797704633,
-     "craft": "T",
-     "k": "galadriel opens|T",
-     "name": "Galadriel Opens",
-     "stand": 1797535434,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797705038
-  },
   "175": {
    "art": "erinnerung",
    "eintraege": [
