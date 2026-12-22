@@ -44,6 +44,10 @@
    "gemeldet": 1797807652,
    "gemeldetFuer": 1797800049
   },
+  "hermine opens|T": {
+   "gemeldet": 1797899440,
+   "gemeldetFuer": 1797899265
+  },
   "merlin opens|T": {
    "gemeldet": 1797898531,
    "gemeldetFuer": 1797862255
@@ -806,6 +810,20 @@
     }
    ],
    "zeit": 1797898531
+  },
+  "204": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797899265,
+     "craft": "T",
+     "k": "hermine opens|T",
+     "name": "Hermine Opens",
+     "stand": 1797730068,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797899440
   }
  },
  "sammelTag": "2026-12-21",
