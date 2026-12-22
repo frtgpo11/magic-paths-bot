@@ -19,8 +19,8 @@
   "drstrange opens|T": {
    "gecraftetStand": 1796925731,
    "gecraftetVon": "Olaf",
-   "gemeldet": 1797783331,
-   "gemeldetFuer": 1797782790
+   "gemeldet": 1797955252,
+   "gemeldetFuer": 1797955054
   },
   "friendly enemy|T": {
    "gemeldet": 1797951652,
@@ -912,6 +912,20 @@
     }
    ],
    "zeit": 1797951652
+  },
+  "232": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1797955054,
+     "craft": "T",
+     "k": "drstrange opens|T",
+     "name": "Drstrange Opens",
+     "stand": 1797785856,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797955252
   }
  },
  "sammelTag": "2026-12-22",
