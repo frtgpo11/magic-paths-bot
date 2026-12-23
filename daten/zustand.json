@@ -5,7 +5,7 @@
    "gemeldetFuer": 1797894211
   },
   "alatar opens|T": {
-   "gemeldet": 1797980469,
+   "gemeldet": 1798016452,
    "gemeldetFuer": 1797897689
   },
   "babajaga opens|T": {
@@ -31,7 +31,7 @@
    "gemeldetFuer": 1797800337
   },
   "galadriel opens|T": {
-   "gemeldet": 1797980469,
+   "gemeldet": 1798016452,
    "gemeldetFuer": 1797889470
   },
   "gandalf opens|M": {
@@ -1402,8 +1402,30 @@
     }
    ],
    "zeit": 1797986730
+  },
+  "274": {
+   "art": "sammel",
+   "eintraege": [
+    {
+     "bereitAb": 1797889470,
+     "craft": "T",
+     "k": "galadriel opens|T",
+     "name": "Galadriel Opens",
+     "stand": 1797720271,
+     "zusatz": "Arkanit"
+    },
+    {
+     "bereitAb": 1797897689,
+     "craft": "T",
+     "k": "alatar opens|T",
+     "name": "Alatar Opens",
+     "stand": 1797728490,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1798016452
   }
  },
- "sammelTag": "2026-12-22",
+ "sammelTag": "2026-12-23",
  "telegramOffset": 469832796
 }
