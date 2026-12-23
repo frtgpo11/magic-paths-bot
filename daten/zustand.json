@@ -41,7 +41,7 @@
    "gemeldetFuer": 1797978765
   },
   "gandalf opens|T": {
-   "gemeldet": 1797977732,
+   "gemeldet": 1797984952,
    "gemeldetFuer": 1797969823
   },
   "hermine opens|M": {
@@ -59,20 +59,6 @@
  },
  "gewarntFuer": 1797819241,
  "nachrichten": {
-  "179": {
-   "art": "meldung",
-   "eintraege": [
-    {
-     "bereitAb": 1797724069,
-     "craft": "T",
-     "k": "alatar opens|T",
-     "name": "Alatar Opens",
-     "stand": 1797554870,
-     "zusatz": "Arkanit"
-    }
-   ],
-   "zeit": 1797724849
-  },
   "180": {
    "art": "erinnerung",
    "eintraege": [
@@ -1402,6 +1388,20 @@
     }
    ],
    "zeit": 1797984049
+  },
+  "272": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797969823,
+     "craft": "T",
+     "k": "gandalf opens|T",
+     "name": "Gandalf Opens",
+     "stand": 1797800624,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1797984952
   }
  },
  "sammelTag": "2026-12-22",
