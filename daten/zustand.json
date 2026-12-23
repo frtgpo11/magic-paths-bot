@@ -5,7 +5,7 @@
    "gemeldetFuer": 1797894211
   },
   "alatar opens|T": {
-   "gemeldet": 1798030853,
+   "gemeldet": 1798038055,
    "gemeldetFuer": 1797897689
   },
   "babajaga opens|T": {
@@ -31,7 +31,7 @@
    "gemeldetFuer": 1797800337
   },
   "galadriel opens|T": {
-   "gemeldet": 1798030853,
+   "gemeldet": 1798038055,
    "gemeldetFuer": 1797889470
   },
   "gandalf opens|M": {
@@ -53,7 +53,7 @@
    "gemeldetFuer": 1797899265
   },
   "merlin opens|M": {
-   "gemeldet": 1798030853,
+   "gemeldet": 1798038055,
    "gemeldetFuer": 1798030764
   },
   "merlin opens|T": {
@@ -1512,6 +1512,48 @@
     }
    ],
    "zeit": 1798033533
+  },
+  "281": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797889470,
+     "craft": "T",
+     "k": "galadriel opens|T",
+     "name": "Galadriel Opens",
+     "stand": 1797720271,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1798038055
+  },
+  "282": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797897689,
+     "craft": "T",
+     "k": "alatar opens|T",
+     "name": "Alatar Opens",
+     "stand": 1797728490,
+     "zusatz": "Arkanit"
+    }
+   ],
+   "zeit": 1798038055
+  },
+  "283": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1798030764,
+     "craft": "M",
+     "k": "merlin opens|M",
+     "name": "Merlin Opens",
+     "stand": 1797688765,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1798038055
   }
  },
  "sammelTag": "2026-12-23",
