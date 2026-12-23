@@ -37,7 +37,7 @@
   "gandalf opens|M": {
    "gecraftetStand": 1796741051,
    "gecraftetVon": "Olaf",
-   "gemeldet": 1797979532,
+   "gemeldet": 1797986730,
    "gemeldetFuer": 1797978765
   },
   "gandalf opens|T": {
@@ -1402,6 +1402,20 @@
     }
    ],
    "zeit": 1797984952
+  },
+  "273": {
+   "art": "erinnerung",
+   "eintraege": [
+    {
+     "bereitAb": 1797978765,
+     "craft": "M",
+     "k": "gandalf opens|M",
+     "name": "Gandalf Opens",
+     "stand": 1797636767,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1797986730
   }
  },
  "sammelTag": "2026-12-22",
