@@ -13,8 +13,8 @@
    "gemeldetFuer": 1797857161
   },
   "drstrange opens|M": {
-   "gemeldet": 1797690652,
-   "gemeldetFuer": 1797675928
+   "gemeldet": 1798033533,
+   "gemeldetFuer": 1798033088
   },
   "drstrange opens|T": {
    "gecraftetStand": 1796925731,
@@ -1498,6 +1498,20 @@
     }
    ],
    "zeit": 1798030853
+  },
+  "280": {
+   "art": "meldung",
+   "eintraege": [
+    {
+     "bereitAb": 1798033088,
+     "craft": "M",
+     "k": "drstrange opens|M",
+     "name": "Drstrange Opens",
+     "stand": 1797691090,
+     "zusatz": ""
+    }
+   ],
+   "zeit": 1798033533
   }
  },
  "sammelTag": "2026-12-23",
